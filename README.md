@@ -347,7 +347,7 @@ The entire flow takes about 10–15 seconds under normal lighting.
 
 ```swift
 case .success(let data):
-    data.fullName            // e.g. "KWAME MENSAH"
+    data.fullName            // e.g. "BRIDGET GAFA"
     data.personalIdNumber    // e.g. "GHA-000000000-0"
     data.documentNumber      // from MRZ
     data.dateOfBirth         // e.g. "01/01/1990"
